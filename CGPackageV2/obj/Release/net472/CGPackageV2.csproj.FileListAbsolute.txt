@@ -1,0 +1,10 @@
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\bin\Release\net472\CGPackageV2.exe.config
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\bin\Release\net472\CGPackageV2.exe
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\bin\Release\net472\CGPackageV2.pdb
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\obj\Release\net472\CGPackageV2.csproj.AssemblyReference.cache
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\obj\Release\net472\CGPackageV2.GeneratedMSBuildEditorConfig.editorconfig
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\obj\Release\net472\CGPackageV2.AssemblyInfoInputs.cache
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\obj\Release\net472\CGPackageV2.AssemblyInfo.cs
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\obj\Release\net472\CGPackageV2.csproj.CoreCompileInputs.cache
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\obj\Release\net472\CGPackageV2.exe
+E:\semester2\graphic\project\CGPackageV2\CGPackageV2\obj\Release\net472\CGPackageV2.pdb
